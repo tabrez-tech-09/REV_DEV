@@ -6,9 +6,9 @@ public class mainTest {
       /*   world testWorld = new world();
         testWorld.start(); */
 
-        world2 testWorld = new world2();
-        Thread t1 = new Thread(testWorld);
-        t1.start();
+        world2 testWorld = new world2(); // new
+        Thread t1 = new Thread(testWorld); // runnable
+        t1.start(); 
         
 
         for(; ;){
